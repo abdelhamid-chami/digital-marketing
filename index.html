@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احتراف التسويق الرقمي في المغرب | ورشة تفاعلية</title>
+    <!-- CSS stylesheet link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Application Header -->
+        <header>
+            <div class="logo-section">
+                <div class="logo-icon">🚀</div>
+                <div class="logo-text">
+                    <h1 style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                        <span>التسويق الرقمي بالمغرب</span>
+                        <span style="font-size: 0.85rem; font-weight: 800; color: var(--secondary); background: rgba(245, 158, 11, 0.08); padding: 2px 12px; border-radius: 30px; border: 1px solid rgba(245, 158, 11, 0.15); font-family: var(--font-ar);">المدرب: عبد الحميد شامي</span>
+                    </h1>
+                    <span>Digital Marketing Morocco Workshop</span>
+                </div>
+            </div>
+
+            <div class="controls-section">
+                <!-- Theme Toggle Button -->
+                <button id="themeToggleBtn" class="theme-toggle-btn" title="تغيير المظهر">🌙</button>
+
+                <!-- Mode Toggle (Presenter vs Audience View) -->
+                <div class="mode-toggle">
+                    <button class="mode-btn active" id="modePresenterBtn">وضع المدرب (Presenter Mode)</button>
+                    <button class="mode-btn" id="modeAudienceBtn">وضع الحضور (Audience Mode)</button>
+                </div>
+
+                <!-- Slide Quick Jump Dropdown -->
+                <div class="slide-selector-wrapper">
+                    <select id="slideSelect" class="slide-select">
+                        <!-- Options populated by JavaScript -->
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Workspace (Grid layout changes based on view mode) -->
+        <main class="presentation-workspace" id="workspace">
+            <!-- Left Panel: Slide Viewport (Projected screen) -->
+            <section class="slide-viewport" id="slideViewport">
+                <!-- Content injected dynamically by JS -->
+            </section>
+
+            <!-- Right Panel: Presenter Dashboard (Visible only in Presenter Mode) -->
+            <aside class="presenter-dashboard" id="presenterDashboard">
+                <!-- Speaker Notes -->
+                <div class="dashboard-card notes-card">
+                    <h3>💡 ملاحظات المدرب</h3>
+                    <div class="notes-content">
+                        <!-- Notes content injected dynamically by JS -->
+                    </div>
+                </div>
+
+                <!-- Speech Script -->
+                <div class="dashboard-card speech-card">
+                    <h3>🎤 السيناريو اللفظي (ماذا تقول للجمهور)</h3>
+                    <div class="speech-content" id="speechContent">
+                        <!-- Speech script content injected dynamically by JS -->
+                    </div>
+                </div>
+
+                <!-- Questions to Ask -->
+                <div class="dashboard-card questions-card">
+                    <h3>❓ أسئلة تفاعلية للجمهور</h3>
+                    <ul class="questions-list">
+                        <!-- Questions injected dynamically by JS -->
+                    </ul>
+                </div>
+
+                <!-- Interactive Activity Details & Live Stopwatch -->
+                <div class="dashboard-card activity-card">
+                    <h3>⏱️ النشاط التفاعلي والمؤقت</h3>
+                    <div class="activity-details">
+                        <div class="activity-desc">
+                            <!-- Activity description injected dynamically by JS -->
+                        </div>
+                        <div class="timer-box">
+                            <span class="timer-display" id="timerDisplay">00:00</span>
+                            <div class="timer-controls">
+                                <button class="timer-btn start" id="timerStartBtn">بدء المؤقت</button>
+                                <button class="timer-btn reset" id="timerResetBtn">إعادة ضبط</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- Navigation Footer -->
+        <footer class="navigation-footer">
+            <button class="nav-btn" id="prevBtn">
+                <span>السابق</span>
+                <span>→</span>
+            </button>
+            <div class="nav-info">
+                الشريحة <span id="slideNumIndicator">1</span> / 24
+            </div>
+            <button class="nav-btn" id="nextBtn">
+                <span>←</span>
+                <span>التالي</span>
+            </button>
+        </footer>
+    </div>
+
+    <!-- Embedded hero image (Base64) for full portability -->
+    <script src="hero_base64.js"></script>
+    <!-- Embedded Moroccan cultural images (Base64) for full portability -->
+    <script src="images_base64.js"></script>
+    <!-- Main JavaScript application -->
+    <script src="script.js"></script>
+</body>
+</html>
